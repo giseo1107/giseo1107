@@ -4,7 +4,6 @@
 
 랩과 작사를 하면서 백엔드 개발을 공부하고 있습니다. 사람들이 실제로 쓰는 작은 도구를 혼자 끝까지 만들어 내놓는 걸 좋아해요.
 
-- 🎓 남서울대학교 멀티미디어학과 · Codeit Spring 백엔드 14기
 - 🎧 Next: an open-source **Korean rhyme-matching library** for lyricists — 발음 기준으로 라임을 찾아 주는 도구
 
 #### 📱 Apps in Toss — 미니앱 26개 출시 (2026.11–12)
