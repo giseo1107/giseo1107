@@ -8,7 +8,7 @@
 
 #### 📱 Apps in Toss — 미니앱 26개 출시 (2026.11–12)
 
-토스 앱 안에서 바로 쓰는 미니앱([앱인토스](https://toss.im/apps-in-toss))을 혼자 만들어 26개 출시했어요. 게임 5개는 Microsoft Store에도 올렸어요.
+토스 앱 안에서 바로 쓰는 미니앱([앱인토스](https://toss.im/apps-in-toss))을 혼자 만들어 26개 출시했어요. 게임 5개는 Microsoft Store에도 올렸어요. 26개 모두 오픈소스이고, 다른 미니앱 개발자를 위해 출시하며 배운 것을 [영어 플레이북](https://github.com/giseo1107/apps-in-toss/blob/main/PLAYBOOK.md)으로 정리했어요.
 
 **게임 (오픈소스 · 웹에서 바로 하기)**
 
@@ -21,7 +21,7 @@
 | 2027 스톱워치 | 숨은 초시계를 20.27초에 멈추는 새해 게임 | [play](https://giseo1107.github.io/stopwatch-2027/) | [repo](https://github.com/giseo1107/stopwatch-2027) |
 | 이마 스피드퀴즈 | 폰을 이마에 대고 제시어를 맞히는 파티 퀴즈 | [play](https://giseo1107.github.io/ima-speed-quiz/) | [repo](https://github.com/giseo1107/ima-speed-quiz) |
 
-**생활 도구 (토스 미니앱 20개)**
+**생활 도구 (토스 미니앱 20개 · 전체 소스 → [apps-in-toss](https://github.com/giseo1107/apps-in-toss))**
 
 - 모임: 모임 정산서 · 모임 회비 장부 · 모임 점수판 · 모임 대진표 · 공평한 팀 나누기 · 복불복 뽑기 · 마니또 뽑기
 - 연말·새해: 2027 카운트다운 · 2027 만다라트 · 우리 집 2027 연표 · 작심삼일 122번 · 연말 질문 카드 · 새해 덕담 카드
